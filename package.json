@@ -1,0 +1,12 @@
+{
+  "name": "playwright-google-search",
+  "version": "1.0.0",
+  "description": "Playwright test: fill 'ploy' in Google search",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1"
+  }
+}
